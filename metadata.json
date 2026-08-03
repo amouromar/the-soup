@@ -1,0 +1,6 @@
+{
+  "name": "The Soup",
+  "description": "CRAV | Artisan Smashed Burgers - Écrasé Frais, Goût Audacieux. High visual fidelity recreation with French/English copy, custom Modak typography, and bold burger craftsmanship.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

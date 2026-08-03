@@ -1,0 +1,95 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Modak&family=Mouse+Memoirs&display=swap");
+@import "tailwindcss";
+
+@layer utilities {
+  .font-modak {
+    font-family: "Modak", cursive, sans-serif;
+  }
+  .font-mouse {
+    font-family: "Mouse Memoirs", sans-serif;
+  }
+  .font-inter {
+    font-family: "Inter", sans-serif;
+  }
+
+  /* CRAV Palette */
+  .bg-crav-red {
+    background-color: #f91814;
+  }
+  .text-crav-red {
+    color: #f91814;
+  }
+  .border-crav-red {
+    border-color: #f91814;
+  }
+
+  .bg-crav-cream {
+    background-color: #f4ebe1;
+  }
+  .text-crav-cream {
+    color: #f4ebe1;
+  }
+  .border-crav-cream {
+    border-color: #f4ebe1;
+  }
+
+  .bg-crav-gold {
+    background-color: #f4a804;
+  }
+  .text-crav-gold {
+    color: #f4a804;
+  }
+  .border-crav-gold {
+    border-color: #f4a804;
+  }
+
+  .bg-crav-brown {
+    background-color: #2c1608;
+  }
+  .text-crav-brown {
+    color: #2c1608;
+  }
+  .border-crav-brown {
+    border-color: #2c1608;
+  }
+
+  .bg-crav-yellow {
+    background-color: #f9cd25;
+  }
+  .text-crav-yellow {
+    color: #f9cd25;
+  }
+}
+
+a,
+button {
+  transition: all 0.3s ease-in-out;
+  cursor: pointer;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #f4ebe1;
+  color: #2c1608;
+  font-family: "Inter", sans-serif;
+}
+
+::selection {
+  background: #3773f5;
+  color: #ffffff;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #f4ebe1;
+}
+::-webkit-scrollbar-thumb {
+  background: #949494;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #7a7979;
+}
