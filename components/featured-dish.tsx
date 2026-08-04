@@ -93,7 +93,7 @@ export default function FeaturedDishSection() {
                 <div className="absolute inset-2 rounded-full border border-bone/5 pointer-events-none" />
               </div>
 
-              <div className="absolute bottom-4 right-4 text-[11px] font-sans text-bone/50 flex items-center space-x-1.5 opacity-40">
+              <div className="absolute bottom-2 right-2 text-[11px] font-sans text-bone/50 flex items-center space-x-1.5 opacity-40">
                 <Info className="w-3.5 h-3.5 text-copper" />
                 <span>Click on an ingredient to learn more</span>
               </div>

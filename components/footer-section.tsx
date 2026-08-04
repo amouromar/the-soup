@@ -186,11 +186,6 @@ export default function FooterSection() {
           <div>
             © {new Date().getFullYear()} THE SOUP • 482 GREENE STREET, NYC.
           </div>
-          <div className="flex items-center space-x-6">
-            <span>LUXURY IS PATIENT</span>
-            <span>•</span>
-            <span>ALL RIGHTS RESERVED.</span>
-          </div>
         </div>
       </div>
     </footer>
